@@ -17,6 +17,9 @@
     "prepare": "husky install",
     "migrate:dev": "dotenv -e .env.development -- npx prisma migrate dev"
   },
+  "prisma": {
+    "seed": "node prisma/seed.js"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",

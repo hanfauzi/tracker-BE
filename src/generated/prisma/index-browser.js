@@ -127,6 +127,7 @@ exports.Prisma.UserScalarFieldEnum = {
   role: 'role',
   phoneNumber: 'phoneNumber',
   password: 'password',
+  profileUrl: 'profileUrl',
   verifyToken: 'verifyToken',
   parentId: 'parentId',
   familyCode: 'familyCode',
@@ -145,6 +146,24 @@ exports.Prisma.RefreshTokenScalarFieldEnum = {
   tokenHash: 'tokenHash',
   expiresAt: 'expiresAt',
   revokedAt: 'revokedAt',
+  createdAt: 'createdAt'
+};
+
+exports.Prisma.TaskTemplateScalarFieldEnum = {
+  id: 'id',
+  name: 'name',
+  iconUrl: 'iconUrl',
+  category: 'category',
+  createdAt: 'createdAt'
+};
+
+exports.Prisma.TaskScalarFieldEnum = {
+  id: 'id',
+  parentId: 'parentId',
+  childId: 'childId',
+  templateId: 'templateId',
+  status: 'status',
+  completedAt: 'completedAt',
   createdAt: 'createdAt'
 };
 
@@ -167,9 +186,16 @@ exports.Role = exports.$Enums.Role = {
   CHILD: 'CHILD'
 };
 
+exports.TaskStatus = exports.$Enums.TaskStatus = {
+  PENDING: 'PENDING',
+  COMPLETED: 'COMPLETED'
+};
+
 exports.Prisma.ModelName = {
   User: 'User',
-  RefreshToken: 'RefreshToken'
+  RefreshToken: 'RefreshToken',
+  TaskTemplate: 'TaskTemplate',
+  Task: 'Task'
 };
 
 /**

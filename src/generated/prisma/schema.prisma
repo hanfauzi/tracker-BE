@@ -16,6 +16,7 @@ model User {
   role              Role
   phoneNumber       String?        @map("phone_number")
   password          String?
+  profileUrl        String?        @map("profile_url")
   verifyToken       String?        @map("verify_token")
   parentId          String?        @map("parent_id")
   familyCode        String?        @unique @map("family_code")
@@ -29,6 +30,8 @@ model User {
   isActive          Boolean        @default(false) @map("is_actaive")
   createdAt         DateTime       @default(now()) @map("created_at")
   RefreshToken      RefreshToken[]
+  parentTasks       Task[]         @relation("ParentTasks")
+  childTasks        Task[]         @relation("ChildTasks")
 
   @@map("user")
 }
@@ -48,4 +51,36 @@ model RefreshToken {
   user      User      @relation(fields: [userId], references: [id])
 
   @@map("refresh_token")
+}
+
+model TaskTemplate {
+  id        String   @id @default(uuid())
+  name      String
+  iconUrl   String   @map("icon_url")
+  category  String
+  createdAt DateTime @default(now()) @map("created_at")
+  Task      Task[]
+
+  @@map("task_template")
+}
+
+model Task {
+  id          String     @id @default(uuid())
+  parentId    String     @map("parent_id")
+  childId     String     @map("child_id")
+  templateId  String     @map("template_id")
+  status      TaskStatus @default(PENDING)
+  completedAt DateTime?
+  createdAt   DateTime   @default(now())
+
+  parent   User         @relation("ParentTasks", fields: [parentId], references: [id])
+  child    User         @relation("ChildTasks", fields: [childId], references: [id])
+  template TaskTemplate @relation(fields: [templateId], references: [id])
+
+  @@map("task")
+}
+
+enum TaskStatus {
+  PENDING
+  COMPLETED
 }

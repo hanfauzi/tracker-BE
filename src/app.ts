@@ -14,6 +14,7 @@ import { NotFoundMiddleware } from "./middlewares/not-found.middleware";
 import { ErrorHandlerMiddleware } from "./middlewares/error-handler.middleware";
 import { AuthRouter } from "./modules/auth/auth.router";
 import cookieParser from "cookie-parser";
+import { TasksRouter } from "./modules/tasks/task.router";
 export default class App {
   private app: Express;
 
@@ -25,13 +26,15 @@ export default class App {
   }
 
   private configure(): void {
-    this.app.use(cors({
-    origin: "http://localhost:3000", 
-    credentials: true, 
-  }));
+    this.app.use(
+      cors({
+        origin: "http://localhost:3000",
+        credentials: true,
+      })
+    );
     this.app.use(json());
     this.app.use(urlencoded({ extended: true }));
-    this.app.use(cookieParser())
+    this.app.use(cookieParser());
     this.app.set("trust proxy", 1);
   }
 
@@ -52,6 +55,7 @@ export default class App {
   private routes(): void {
     const mainRouter = new MainRouter();
     const authRouter = new AuthRouter();
+    const tasksRouter = new TasksRouter();
 
     this.app.get("/api", (req: Request, res: Response) => {
       res.send(
@@ -60,7 +64,8 @@ export default class App {
     });
 
     this.app.use(mainRouter.getRouter());
-    this.app.use('/api',authRouter.getRouter());
+    this.app.use("/api", authRouter.getRouter());
+    this.app.use("/api", tasksRouter.getRouter());
   }
 
   public start(): void {

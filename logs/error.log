@@ -438,3 +438,243 @@
   "ip": "::1",
   "statusCode": 400
 }
+[2025-10-29 16:02:13] ERROR: POST /api/parent/create-child - token must be provided  {
+  "name": "AppError",
+  "stack": "AppError: token must be provided\n    at new AppError (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\utils\\app.error.ts:14:11)\n    at C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:10:25\n    at Generator.next (<anonymous>)\n    at C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:8:71\n    at new Promise (<anonymous>)\n    at __awaiter (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:4:12)\n    at verifyToken (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:20:16)\n    at Layer.handleRequest (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\node_modules\\router\\lib\\layer.js:152:17)\n    at next (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\node_modules\\router\\lib\\route.js:157:13)\n    at C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\node_modules\\express-rate-limit\\dist\\index.cjs:899:7",
+  "path": "/api/parent/create-child",
+  "method": "POST",
+  "ip": "::1",
+  "statusCode": 500
+}
+[2025-10-29 16:02:15] ERROR: POST /api/parent/create-child - token must be provided  {
+  "name": "AppError",
+  "stack": "AppError: token must be provided\n    at new AppError (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\utils\\app.error.ts:14:11)\n    at C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:10:25\n    at Generator.next (<anonymous>)\n    at C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:8:71\n    at new Promise (<anonymous>)\n    at __awaiter (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:4:12)\n    at verifyToken (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:20:16)\n    at Layer.handleRequest (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\node_modules\\router\\lib\\layer.js:152:17)\n    at next (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\node_modules\\router\\lib\\route.js:157:13)\n    at C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\node_modules\\express-rate-limit\\dist\\index.cjs:899:7",
+  "path": "/api/parent/create-child",
+  "method": "POST",
+  "ip": "::1",
+  "statusCode": 500
+}
+[2025-10-29 16:02:20] ERROR: POST /api/parent/create-child - token must be provided  {
+  "name": "AppError",
+  "stack": "AppError: token must be provided\n    at new AppError (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\utils\\app.error.ts:14:11)\n    at C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:10:25\n    at Generator.next (<anonymous>)\n    at C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:8:71\n    at new Promise (<anonymous>)\n    at __awaiter (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:4:12)\n    at verifyToken (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:20:16)\n    at Layer.handleRequest (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\node_modules\\router\\lib\\layer.js:152:17)\n    at next (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\node_modules\\router\\lib\\route.js:157:13)\n    at C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\node_modules\\express-rate-limit\\dist\\index.cjs:899:7",
+  "path": "/api/parent/create-child",
+  "method": "POST",
+  "ip": "::1",
+  "statusCode": 500
+}
+[2025-10-29 16:03:39] ERROR: POST /api/parent/create-child - token must be provided  {
+  "name": "AppError",
+  "stack": "AppError: token must be provided\n    at new AppError (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\utils\\app.error.ts:14:11)\n    at C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:10:25\n    at Generator.next (<anonymous>)\n    at C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:8:71\n    at new Promise (<anonymous>)\n    at __awaiter (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:4:12)\n    at verifyToken (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:20:16)\n    at Layer.handleRequest (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\node_modules\\router\\lib\\layer.js:152:17)\n    at next (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\node_modules\\router\\lib\\route.js:157:13)\n    at C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\node_modules\\express-rate-limit\\dist\\index.cjs:899:7",
+  "path": "/api/parent/create-child",
+  "method": "POST",
+  "ip": "::1",
+  "statusCode": 500
+}
+[2025-10-29 16:05:09] ERROR: POST /api/parent/create-child - token must be provided  {
+  "name": "AppError",
+  "stack": "AppError: token must be provided\n    at new AppError (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\utils\\app.error.ts:14:11)\n    at C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:10:25\n    at Generator.next (<anonymous>)\n    at C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:8:71\n    at new Promise (<anonymous>)\n    at __awaiter (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:4:12)\n    at verifyToken (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:20:16)\n    at Layer.handleRequest (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\node_modules\\router\\lib\\layer.js:152:17)\n    at next (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\node_modules\\router\\lib\\route.js:157:13)\n    at C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\node_modules\\express-rate-limit\\dist\\index.cjs:899:7",
+  "path": "/api/parent/create-child",
+  "method": "POST",
+  "ip": "::1",
+  "statusCode": 500
+}
+[2025-10-29 16:05:27] ERROR: POST /api/parent/create-child - token must be provided  {
+  "name": "AppError",
+  "stack": "AppError: token must be provided\n    at new AppError (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\utils\\app.error.ts:14:11)\n    at C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:10:25\n    at Generator.next (<anonymous>)\n    at C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:8:71\n    at new Promise (<anonymous>)\n    at __awaiter (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:4:12)\n    at verifyToken (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:20:16)\n    at Layer.handleRequest (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\node_modules\\router\\lib\\layer.js:152:17)\n    at next (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\node_modules\\router\\lib\\route.js:157:13)\n    at C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\node_modules\\express-rate-limit\\dist\\index.cjs:899:7",
+  "path": "/api/parent/create-child",
+  "method": "POST",
+  "ip": "::1",
+  "statusCode": 500
+}
+[2025-10-29 16:06:38] ERROR: POST /api/parent/create-child - token must be provided  {
+  "name": "AppError",
+  "stack": "AppError: token must be provided\n    at new AppError (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\utils\\app.error.ts:14:11)\n    at C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:10:25\n    at Generator.next (<anonymous>)\n    at C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:8:71\n    at new Promise (<anonymous>)\n    at __awaiter (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:4:12)\n    at verifyToken (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:20:16)\n    at Layer.handleRequest (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\node_modules\\router\\lib\\layer.js:152:17)\n    at next (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\node_modules\\router\\lib\\route.js:157:13)\n    at C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\node_modules\\express-rate-limit\\dist\\index.cjs:899:7",
+  "path": "/api/parent/create-child",
+  "method": "POST",
+  "ip": "::1",
+  "statusCode": 500
+}
+[2025-10-29 16:06:39] ERROR: POST /api/parent/create-child - token must be provided  {
+  "name": "AppError",
+  "stack": "AppError: token must be provided\n    at new AppError (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\utils\\app.error.ts:14:11)\n    at C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:10:25\n    at Generator.next (<anonymous>)\n    at C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:8:71\n    at new Promise (<anonymous>)\n    at __awaiter (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:4:12)\n    at verifyToken (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:20:16)\n    at Layer.handleRequest (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\node_modules\\router\\lib\\layer.js:152:17)\n    at next (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\node_modules\\router\\lib\\route.js:157:13)\n    at C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\node_modules\\express-rate-limit\\dist\\index.cjs:899:7",
+  "path": "/api/parent/create-child",
+  "method": "POST",
+  "ip": "::1",
+  "statusCode": 500
+}
+[2025-10-29 16:08:53] ERROR: POST /api/parent/create-child - token must be provided  {
+  "name": "AppError",
+  "stack": "AppError: token must be provided\n    at new AppError (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\utils\\app.error.ts:14:11)\n    at C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:10:25\n    at Generator.next (<anonymous>)\n    at C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:8:71\n    at new Promise (<anonymous>)\n    at __awaiter (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:4:12)\n    at verifyToken (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:20:16)\n    at Layer.handleRequest (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\node_modules\\router\\lib\\layer.js:152:17)\n    at next (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\node_modules\\router\\lib\\route.js:157:13)\n    at C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\node_modules\\express-rate-limit\\dist\\index.cjs:899:7",
+  "path": "/api/parent/create-child",
+  "method": "POST",
+  "ip": "::1",
+  "statusCode": 500
+}
+[2025-10-29 16:10:58] ERROR: POST /api/parent/create-child - token must be provided  {
+  "name": "AppError",
+  "stack": "AppError: token must be provided\n    at new AppError (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\utils\\app.error.ts:14:11)\n    at C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:10:25\n    at Generator.next (<anonymous>)\n    at C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:8:71\n    at new Promise (<anonymous>)\n    at __awaiter (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:4:12)\n    at verifyToken (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:20:16)\n    at Layer.handleRequest (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\node_modules\\router\\lib\\layer.js:152:17)\n    at next (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\node_modules\\router\\lib\\route.js:157:13)\n    at C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\node_modules\\express-rate-limit\\dist\\index.cjs:899:7",
+  "path": "/api/parent/create-child",
+  "method": "POST",
+  "ip": "::1",
+  "statusCode": 500
+}
+[2025-10-29 16:17:22] ERROR: POST /api/parent/create-child - token must be provided  {
+  "name": "AppError",
+  "stack": "AppError: token must be provided\n    at new AppError (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\utils\\app.error.ts:14:11)\n    at C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:10:25\n    at Generator.next (<anonymous>)\n    at C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:8:71\n    at new Promise (<anonymous>)\n    at __awaiter (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:4:12)\n    at verifyToken (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:20:16)\n    at Layer.handleRequest (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\node_modules\\router\\lib\\layer.js:152:17)\n    at next (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\node_modules\\router\\lib\\route.js:157:13)\n    at C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\node_modules\\express-rate-limit\\dist\\index.cjs:899:7",
+  "path": "/api/parent/create-child",
+  "method": "POST",
+  "ip": "::1",
+  "statusCode": 500
+}
+[2025-10-29 16:18:20] ERROR: POST /api/parent/create-child - token must be provided  {
+  "name": "AppError",
+  "stack": "AppError: token must be provided\n    at new AppError (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\utils\\app.error.ts:14:11)\n    at C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:10:25\n    at Generator.next (<anonymous>)\n    at C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:8:71\n    at new Promise (<anonymous>)\n    at __awaiter (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:4:12)\n    at verifyToken (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:20:16)\n    at Layer.handleRequest (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\node_modules\\router\\lib\\layer.js:152:17)\n    at next (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\node_modules\\router\\lib\\route.js:157:13)\n    at C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\node_modules\\express-rate-limit\\dist\\index.cjs:899:7",
+  "path": "/api/parent/create-child",
+  "method": "POST",
+  "ip": "::1",
+  "statusCode": 500
+}
+[2025-10-29 16:19:34] ERROR: POST /api/parent/create-child - token must be provided  {
+  "name": "AppError",
+  "stack": "AppError: token must be provided\n    at new AppError (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\utils\\app.error.ts:14:11)\n    at C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:10:25\n    at Generator.next (<anonymous>)\n    at C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:8:71\n    at new Promise (<anonymous>)\n    at __awaiter (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:4:12)\n    at verifyToken (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:20:16)\n    at Layer.handleRequest (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\node_modules\\router\\lib\\layer.js:152:17)\n    at next (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\node_modules\\router\\lib\\route.js:157:13)\n    at C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\node_modules\\express-rate-limit\\dist\\index.cjs:899:7",
+  "path": "/api/parent/create-child",
+  "method": "POST",
+  "ip": "::1",
+  "statusCode": 500
+}
+[2025-10-29 16:44:39] ERROR: POST /api/parent/create-child - token must be provided  {
+  "name": "AppError",
+  "stack": "AppError: token must be provided\n    at new AppError (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\utils\\app.error.ts:14:11)\n    at C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:10:25\n    at Generator.next (<anonymous>)\n    at C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:8:71\n    at new Promise (<anonymous>)\n    at __awaiter (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:4:12)\n    at verifyToken (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:20:16)\n    at Layer.handleRequest (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\node_modules\\router\\lib\\layer.js:152:17)\n    at next (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\node_modules\\router\\lib\\route.js:157:13)\n    at C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\node_modules\\express-rate-limit\\dist\\index.cjs:899:7",
+  "path": "/api/parent/create-child",
+  "method": "POST",
+  "ip": "::1",
+  "statusCode": 500
+}
+[2025-10-29 16:44:41] ERROR: POST /api/parent/create-child - token must be provided  {
+  "name": "AppError",
+  "stack": "AppError: token must be provided\n    at new AppError (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\utils\\app.error.ts:14:11)\n    at C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:10:25\n    at Generator.next (<anonymous>)\n    at C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:8:71\n    at new Promise (<anonymous>)\n    at __awaiter (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:4:12)\n    at verifyToken (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:20:16)\n    at Layer.handleRequest (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\node_modules\\router\\lib\\layer.js:152:17)\n    at next (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\node_modules\\router\\lib\\route.js:157:13)\n    at C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\node_modules\\express-rate-limit\\dist\\index.cjs:899:7",
+  "path": "/api/parent/create-child",
+  "method": "POST",
+  "ip": "::1",
+  "statusCode": 500
+}
+[2025-10-29 16:44:44] ERROR: POST /api/parent/create-child - token must be provided  {
+  "name": "AppError",
+  "stack": "AppError: token must be provided\n    at new AppError (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\utils\\app.error.ts:14:11)\n    at C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:10:25\n    at Generator.next (<anonymous>)\n    at C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:8:71\n    at new Promise (<anonymous>)\n    at __awaiter (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:4:12)\n    at verifyToken (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:20:16)\n    at Layer.handleRequest (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\node_modules\\router\\lib\\layer.js:152:17)\n    at next (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\node_modules\\router\\lib\\route.js:157:13)\n    at C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\node_modules\\express-rate-limit\\dist\\index.cjs:899:7",
+  "path": "/api/parent/create-child",
+  "method": "POST",
+  "ip": "::1",
+  "statusCode": 500
+}
+[2025-10-31 10:16:00] ERROR: POST /api/parent/create-child - token must be provided  {
+  "name": "AppError",
+  "stack": "AppError: token must be provided\n    at new AppError (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\utils\\app.error.ts:14:11)\n    at C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:10:25\n    at Generator.next (<anonymous>)\n    at C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:8:71\n    at new Promise (<anonymous>)\n    at __awaiter (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:4:12)\n    at verifyToken (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:20:16)\n    at Layer.handleRequest (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\node_modules\\router\\lib\\layer.js:152:17)\n    at next (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\node_modules\\router\\lib\\route.js:157:13)\n    at C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\node_modules\\express-rate-limit\\dist\\index.cjs:899:7",
+  "path": "/api/parent/create-child",
+  "method": "POST",
+  "ip": "::1",
+  "statusCode": 500
+}
+[2025-10-31 10:16:02] ERROR: POST /api/parent/create-child - token must be provided  {
+  "name": "AppError",
+  "stack": "AppError: token must be provided\n    at new AppError (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\utils\\app.error.ts:14:11)\n    at C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:10:25\n    at Generator.next (<anonymous>)\n    at C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:8:71\n    at new Promise (<anonymous>)\n    at __awaiter (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:4:12)\n    at verifyToken (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:20:16)\n    at Layer.handleRequest (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\node_modules\\router\\lib\\layer.js:152:17)\n    at next (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\node_modules\\router\\lib\\route.js:157:13)\n    at C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\node_modules\\express-rate-limit\\dist\\index.cjs:899:7",
+  "path": "/api/parent/create-child",
+  "method": "POST",
+  "ip": "::1",
+  "statusCode": 500
+}
+[2025-10-31 10:28:59] ERROR: POST /api/parent/create-child - jwt expired  {
+  "name": "TokenExpiredError",
+  "stack": "TokenExpiredError: jwt expired\n    at C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\node_modules\\jsonwebtoken\\verify.js:190:21\n    at getSecret (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\node_modules\\jsonwebtoken\\verify.js:97:14)\n    at Object.module.exports [as verify] (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\node_modules\\jsonwebtoken\\verify.js:101:10)\n    at C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:11:33\n    at Generator.next (<anonymous>)\n    at C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:8:71\n    at new Promise (<anonymous>)\n    at __awaiter (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:4:12)\n    at verifyToken (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:20:16)\n    at Layer.handleRequest (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\node_modules\\router\\lib\\layer.js:152:17)",
+  "path": "/api/parent/create-child",
+  "method": "POST",
+  "ip": "::1",
+  "statusCode": 401
+}
+[2025-10-31 10:32:25] ERROR: POST /api/parent/create-child - jwt expired  {
+  "name": "TokenExpiredError",
+  "stack": "TokenExpiredError: jwt expired\n    at C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\node_modules\\jsonwebtoken\\verify.js:190:21\n    at getSecret (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\node_modules\\jsonwebtoken\\verify.js:97:14)\n    at Object.module.exports [as verify] (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\node_modules\\jsonwebtoken\\verify.js:101:10)\n    at C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:11:33\n    at Generator.next (<anonymous>)\n    at C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:8:71\n    at new Promise (<anonymous>)\n    at __awaiter (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:4:12)\n    at verifyToken (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:20:16)\n    at Layer.handleRequest (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\node_modules\\router\\lib\\layer.js:152:17)",
+  "path": "/api/parent/create-child",
+  "method": "POST",
+  "ip": "::1",
+  "statusCode": 401
+}
+[2025-10-31 10:32:39] ERROR: POST /api/parent/create-child - jwt expired  {
+  "name": "TokenExpiredError",
+  "stack": "TokenExpiredError: jwt expired\n    at C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\node_modules\\jsonwebtoken\\verify.js:190:21\n    at getSecret (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\node_modules\\jsonwebtoken\\verify.js:97:14)\n    at Object.module.exports [as verify] (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\node_modules\\jsonwebtoken\\verify.js:101:10)\n    at C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:11:33\n    at Generator.next (<anonymous>)\n    at C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:8:71\n    at new Promise (<anonymous>)\n    at __awaiter (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:4:12)\n    at verifyToken (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\jwt-verify.middleware.ts:20:16)\n    at Layer.handleRequest (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\node_modules\\router\\lib\\layer.js:152:17)",
+  "path": "/api/parent/create-child",
+  "method": "POST",
+  "ip": "::1",
+  "statusCode": 401
+}
+[2025-11-03 10:26:25] ERROR: POST /api/create-task - parentId should not be empty  {
+  "name": "AppError",
+  "stack": "AppError: parentId should not be empty\n    at new AppError (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\utils\\app.error.ts:14:11)\n    at C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\validate.middleware.ts:18:13\n    at Generator.next (<anonymous>)\n    at fulfilled (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\validate.middleware.ts:5:58)",
+  "path": "/api/create-task",
+  "method": "POST",
+  "ip": "::1",
+  "statusCode": 400
+}
+[2025-11-03 10:26:31] ERROR: POST /api/create-task - parentId should not be empty  {
+  "name": "AppError",
+  "stack": "AppError: parentId should not be empty\n    at new AppError (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\utils\\app.error.ts:14:11)\n    at C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\validate.middleware.ts:18:13\n    at Generator.next (<anonymous>)\n    at fulfilled (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\validate.middleware.ts:5:58)",
+  "path": "/api/create-task",
+  "method": "POST",
+  "ip": "::1",
+  "statusCode": 400
+}
+[2025-11-03 10:26:52] ERROR: POST /api/create-task - parentId should not be empty  {
+  "name": "AppError",
+  "stack": "AppError: parentId should not be empty\n    at new AppError (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\utils\\app.error.ts:14:11)\n    at C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\validate.middleware.ts:18:13\n    at Generator.next (<anonymous>)\n    at fulfilled (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\validate.middleware.ts:5:58)",
+  "path": "/api/create-task",
+  "method": "POST",
+  "ip": "::1",
+  "statusCode": 400
+}
+[2025-11-03 10:26:54] ERROR: POST /api/create-task - parentId should not be empty  {
+  "name": "AppError",
+  "stack": "AppError: parentId should not be empty\n    at new AppError (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\utils\\app.error.ts:14:11)\n    at C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\validate.middleware.ts:18:13\n    at Generator.next (<anonymous>)\n    at fulfilled (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\validate.middleware.ts:5:58)",
+  "path": "/api/create-task",
+  "method": "POST",
+  "ip": "::1",
+  "statusCode": 400
+}
+[2025-11-03 10:26:55] ERROR: POST /api/create-task - parentId should not be empty  {
+  "name": "AppError",
+  "stack": "AppError: parentId should not be empty\n    at new AppError (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\utils\\app.error.ts:14:11)\n    at C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\validate.middleware.ts:18:13\n    at Generator.next (<anonymous>)\n    at fulfilled (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\validate.middleware.ts:5:58)",
+  "path": "/api/create-task",
+  "method": "POST",
+  "ip": "::1",
+  "statusCode": 400
+}
+[2025-11-03 10:28:01] ERROR: POST /api/create-task - parentId should not be empty  {
+  "name": "AppError",
+  "stack": "AppError: parentId should not be empty\n    at new AppError (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\utils\\app.error.ts:14:11)\n    at C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\validate.middleware.ts:18:13\n    at Generator.next (<anonymous>)\n    at fulfilled (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\validate.middleware.ts:5:58)",
+  "path": "/api/create-task",
+  "method": "POST",
+  "ip": "::1",
+  "statusCode": 400
+}
+[2025-11-03 10:29:01] ERROR: POST /api/create-task - parentId should not be empty  {
+  "name": "AppError",
+  "stack": "AppError: parentId should not be empty\n    at new AppError (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\utils\\app.error.ts:14:11)\n    at C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\validate.middleware.ts:18:13\n    at Generator.next (<anonymous>)\n    at fulfilled (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\validate.middleware.ts:5:58)",
+  "path": "/api/create-task",
+  "method": "POST",
+  "ip": "::1",
+  "statusCode": 400
+}
+[2025-11-03 10:29:25] ERROR: POST /api/create-task - parentId should not be empty  {
+  "name": "AppError",
+  "stack": "AppError: parentId should not be empty\n    at new AppError (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\utils\\app.error.ts:14:11)\n    at C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\validate.middleware.ts:18:13\n    at Generator.next (<anonymous>)\n    at fulfilled (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\validate.middleware.ts:5:58)",
+  "path": "/api/create-task",
+  "method": "POST",
+  "ip": "::1",
+  "statusCode": 400
+}
+[2025-11-03 10:30:24] ERROR: POST /api/create-task - parentId should not be empty  {
+  "name": "AppError",
+  "stack": "AppError: parentId should not be empty\n    at new AppError (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\utils\\app.error.ts:14:11)\n    at C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\validate.middleware.ts:18:13\n    at Generator.next (<anonymous>)\n    at fulfilled (C:\\Hanif (Penting)\\PURWADHIKA\\Project\\tracker-BE\\src\\middlewares\\validate.middleware.ts:5:58)",
+  "path": "/api/create-task",
+  "method": "POST",
+  "ip": "::1",
+  "statusCode": 400
+}

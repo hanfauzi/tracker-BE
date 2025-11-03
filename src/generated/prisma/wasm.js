@@ -99,6 +99,7 @@ exports.Prisma.UserScalarFieldEnum = {
   role: 'role',
   phoneNumber: 'phoneNumber',
   password: 'password',
+  profileUrl: 'profileUrl',
   verifyToken: 'verifyToken',
   parentId: 'parentId',
   familyCode: 'familyCode',
@@ -117,6 +118,24 @@ exports.Prisma.RefreshTokenScalarFieldEnum = {
   tokenHash: 'tokenHash',
   expiresAt: 'expiresAt',
   revokedAt: 'revokedAt',
+  createdAt: 'createdAt'
+};
+
+exports.Prisma.TaskTemplateScalarFieldEnum = {
+  id: 'id',
+  name: 'name',
+  iconUrl: 'iconUrl',
+  category: 'category',
+  createdAt: 'createdAt'
+};
+
+exports.Prisma.TaskScalarFieldEnum = {
+  id: 'id',
+  parentId: 'parentId',
+  childId: 'childId',
+  templateId: 'templateId',
+  status: 'status',
+  completedAt: 'completedAt',
   createdAt: 'createdAt'
 };
 
@@ -139,9 +158,16 @@ exports.Role = exports.$Enums.Role = {
   CHILD: 'CHILD'
 };
 
+exports.TaskStatus = exports.$Enums.TaskStatus = {
+  PENDING: 'PENDING',
+  COMPLETED: 'COMPLETED'
+};
+
 exports.Prisma.ModelName = {
   User: 'User',
-  RefreshToken: 'RefreshToken'
+  RefreshToken: 'RefreshToken',
+  TaskTemplate: 'TaskTemplate',
+  Task: 'Task'
 };
 /**
  * Create the Client
@@ -190,13 +216,13 @@ const config = {
       }
     }
   },
-  "inlineSchema": "generator client {\n  provider = \"prisma-client-js\"\n  output   = \"../src/generated/prisma\"\n}\n\ndatasource db {\n  provider  = \"postgresql\"\n  url       = env(\"DATABASE_URL\")\n  directUrl = env(\"DIRECT_URL\")\n}\n\nmodel User {\n  id                String         @id @default(uuid())\n  email             String?        @unique\n  name              String?\n  role              Role\n  phoneNumber       String?        @map(\"phone_number\")\n  password          String?\n  verifyToken       String?        @map(\"verify_token\")\n  parentId          String?        @map(\"parent_id\")\n  familyCode        String?        @unique @map(\"family_code\")\n  children          User[]         @relation(\"ParentChildren\")\n  parent            User?          @relation(\"ParentChildren\", fields: [parentId], references: [id])\n  pinHash           String?        @map(\"pin_hash\")\n  childCode         String?        @unique @map(\"child_code\")\n  codeExpiresAt     DateTime?      @map(\"code_expires_at\")\n  failedPinAttempts Int            @default(0) @map(\"failed_pin_attempts\")\n  lockedUntil       DateTime?      @map(\"locked_until\")\n  isActive          Boolean        @default(false) @map(\"is_actaive\")\n  createdAt         DateTime       @default(now()) @map(\"created_at\")\n  RefreshToken      RefreshToken[]\n\n  @@map(\"user\")\n}\n\nenum Role {\n  PARENT\n  CHILD\n}\n\nmodel RefreshToken {\n  id        String    @id @default(uuid())\n  userId    String    @map(\"user_id\")\n  tokenHash String    @unique @map(\"token_hash\")\n  expiresAt DateTime  @map(\"expires_at\")\n  revokedAt DateTime? @map(\"revoked_at\")\n  createdAt DateTime  @default(now()) @map(\"created_at\")\n  user      User      @relation(fields: [userId], references: [id])\n\n  @@map(\"refresh_token\")\n}\n",
-  "inlineSchemaHash": "a451ff2db0074833b65999d603304e43397b5658b0552d532d6104a18af67005",
+  "inlineSchema": "generator client {\n  provider = \"prisma-client-js\"\n  output   = \"../src/generated/prisma\"\n}\n\ndatasource db {\n  provider  = \"postgresql\"\n  url       = env(\"DATABASE_URL\")\n  directUrl = env(\"DIRECT_URL\")\n}\n\nmodel User {\n  id                String         @id @default(uuid())\n  email             String?        @unique\n  name              String?\n  role              Role\n  phoneNumber       String?        @map(\"phone_number\")\n  password          String?\n  profileUrl        String?        @map(\"profile_url\")\n  verifyToken       String?        @map(\"verify_token\")\n  parentId          String?        @map(\"parent_id\")\n  familyCode        String?        @unique @map(\"family_code\")\n  children          User[]         @relation(\"ParentChildren\")\n  parent            User?          @relation(\"ParentChildren\", fields: [parentId], references: [id])\n  pinHash           String?        @map(\"pin_hash\")\n  childCode         String?        @unique @map(\"child_code\")\n  codeExpiresAt     DateTime?      @map(\"code_expires_at\")\n  failedPinAttempts Int            @default(0) @map(\"failed_pin_attempts\")\n  lockedUntil       DateTime?      @map(\"locked_until\")\n  isActive          Boolean        @default(false) @map(\"is_actaive\")\n  createdAt         DateTime       @default(now()) @map(\"created_at\")\n  RefreshToken      RefreshToken[]\n  parentTasks       Task[]         @relation(\"ParentTasks\")\n  childTasks        Task[]         @relation(\"ChildTasks\")\n\n  @@map(\"user\")\n}\n\nenum Role {\n  PARENT\n  CHILD\n}\n\nmodel RefreshToken {\n  id        String    @id @default(uuid())\n  userId    String    @map(\"user_id\")\n  tokenHash String    @unique @map(\"token_hash\")\n  expiresAt DateTime  @map(\"expires_at\")\n  revokedAt DateTime? @map(\"revoked_at\")\n  createdAt DateTime  @default(now()) @map(\"created_at\")\n  user      User      @relation(fields: [userId], references: [id])\n\n  @@map(\"refresh_token\")\n}\n\nmodel TaskTemplate {\n  id        String   @id @default(uuid())\n  name      String\n  iconUrl   String   @map(\"icon_url\")\n  category  String\n  createdAt DateTime @default(now()) @map(\"created_at\")\n  Task      Task[]\n\n  @@map(\"task_template\")\n}\n\nmodel Task {\n  id          String     @id @default(uuid())\n  parentId    String     @map(\"parent_id\")\n  childId     String     @map(\"child_id\")\n  templateId  String     @map(\"template_id\")\n  status      TaskStatus @default(PENDING)\n  completedAt DateTime?\n  createdAt   DateTime   @default(now())\n\n  parent   User         @relation(\"ParentTasks\", fields: [parentId], references: [id])\n  child    User         @relation(\"ChildTasks\", fields: [childId], references: [id])\n  template TaskTemplate @relation(fields: [templateId], references: [id])\n\n  @@map(\"task\")\n}\n\nenum TaskStatus {\n  PENDING\n  COMPLETED\n}\n",
+  "inlineSchemaHash": "800db420af7365e6bc4e2dde0ad50901f68356eb00b27a01b673061a25ee8528",
   "copyEngine": true
 }
 config.dirname = '/'
 
-config.runtimeDataModel = JSON.parse("{\"models\":{\"User\":{\"fields\":[{\"name\":\"id\",\"kind\":\"scalar\",\"type\":\"String\"},{\"name\":\"email\",\"kind\":\"scalar\",\"type\":\"String\"},{\"name\":\"name\",\"kind\":\"scalar\",\"type\":\"String\"},{\"name\":\"role\",\"kind\":\"enum\",\"type\":\"Role\"},{\"name\":\"phoneNumber\",\"kind\":\"scalar\",\"type\":\"String\",\"dbName\":\"phone_number\"},{\"name\":\"password\",\"kind\":\"scalar\",\"type\":\"String\"},{\"name\":\"verifyToken\",\"kind\":\"scalar\",\"type\":\"String\",\"dbName\":\"verify_token\"},{\"name\":\"parentId\",\"kind\":\"scalar\",\"type\":\"String\",\"dbName\":\"parent_id\"},{\"name\":\"familyCode\",\"kind\":\"scalar\",\"type\":\"String\",\"dbName\":\"family_code\"},{\"name\":\"children\",\"kind\":\"object\",\"type\":\"User\",\"relationName\":\"ParentChildren\"},{\"name\":\"parent\",\"kind\":\"object\",\"type\":\"User\",\"relationName\":\"ParentChildren\"},{\"name\":\"pinHash\",\"kind\":\"scalar\",\"type\":\"String\",\"dbName\":\"pin_hash\"},{\"name\":\"childCode\",\"kind\":\"scalar\",\"type\":\"String\",\"dbName\":\"child_code\"},{\"name\":\"codeExpiresAt\",\"kind\":\"scalar\",\"type\":\"DateTime\",\"dbName\":\"code_expires_at\"},{\"name\":\"failedPinAttempts\",\"kind\":\"scalar\",\"type\":\"Int\",\"dbName\":\"failed_pin_attempts\"},{\"name\":\"lockedUntil\",\"kind\":\"scalar\",\"type\":\"DateTime\",\"dbName\":\"locked_until\"},{\"name\":\"isActive\",\"kind\":\"scalar\",\"type\":\"Boolean\",\"dbName\":\"is_actaive\"},{\"name\":\"createdAt\",\"kind\":\"scalar\",\"type\":\"DateTime\",\"dbName\":\"created_at\"},{\"name\":\"RefreshToken\",\"kind\":\"object\",\"type\":\"RefreshToken\",\"relationName\":\"RefreshTokenToUser\"}],\"dbName\":\"user\"},\"RefreshToken\":{\"fields\":[{\"name\":\"id\",\"kind\":\"scalar\",\"type\":\"String\"},{\"name\":\"userId\",\"kind\":\"scalar\",\"type\":\"String\",\"dbName\":\"user_id\"},{\"name\":\"tokenHash\",\"kind\":\"scalar\",\"type\":\"String\",\"dbName\":\"token_hash\"},{\"name\":\"expiresAt\",\"kind\":\"scalar\",\"type\":\"DateTime\",\"dbName\":\"expires_at\"},{\"name\":\"revokedAt\",\"kind\":\"scalar\",\"type\":\"DateTime\",\"dbName\":\"revoked_at\"},{\"name\":\"createdAt\",\"kind\":\"scalar\",\"type\":\"DateTime\",\"dbName\":\"created_at\"},{\"name\":\"user\",\"kind\":\"object\",\"type\":\"User\",\"relationName\":\"RefreshTokenToUser\"}],\"dbName\":\"refresh_token\"}},\"enums\":{},\"types\":{}}")
+config.runtimeDataModel = JSON.parse("{\"models\":{\"User\":{\"fields\":[{\"name\":\"id\",\"kind\":\"scalar\",\"type\":\"String\"},{\"name\":\"email\",\"kind\":\"scalar\",\"type\":\"String\"},{\"name\":\"name\",\"kind\":\"scalar\",\"type\":\"String\"},{\"name\":\"role\",\"kind\":\"enum\",\"type\":\"Role\"},{\"name\":\"phoneNumber\",\"kind\":\"scalar\",\"type\":\"String\",\"dbName\":\"phone_number\"},{\"name\":\"password\",\"kind\":\"scalar\",\"type\":\"String\"},{\"name\":\"profileUrl\",\"kind\":\"scalar\",\"type\":\"String\",\"dbName\":\"profile_url\"},{\"name\":\"verifyToken\",\"kind\":\"scalar\",\"type\":\"String\",\"dbName\":\"verify_token\"},{\"name\":\"parentId\",\"kind\":\"scalar\",\"type\":\"String\",\"dbName\":\"parent_id\"},{\"name\":\"familyCode\",\"kind\":\"scalar\",\"type\":\"String\",\"dbName\":\"family_code\"},{\"name\":\"children\",\"kind\":\"object\",\"type\":\"User\",\"relationName\":\"ParentChildren\"},{\"name\":\"parent\",\"kind\":\"object\",\"type\":\"User\",\"relationName\":\"ParentChildren\"},{\"name\":\"pinHash\",\"kind\":\"scalar\",\"type\":\"String\",\"dbName\":\"pin_hash\"},{\"name\":\"childCode\",\"kind\":\"scalar\",\"type\":\"String\",\"dbName\":\"child_code\"},{\"name\":\"codeExpiresAt\",\"kind\":\"scalar\",\"type\":\"DateTime\",\"dbName\":\"code_expires_at\"},{\"name\":\"failedPinAttempts\",\"kind\":\"scalar\",\"type\":\"Int\",\"dbName\":\"failed_pin_attempts\"},{\"name\":\"lockedUntil\",\"kind\":\"scalar\",\"type\":\"DateTime\",\"dbName\":\"locked_until\"},{\"name\":\"isActive\",\"kind\":\"scalar\",\"type\":\"Boolean\",\"dbName\":\"is_actaive\"},{\"name\":\"createdAt\",\"kind\":\"scalar\",\"type\":\"DateTime\",\"dbName\":\"created_at\"},{\"name\":\"RefreshToken\",\"kind\":\"object\",\"type\":\"RefreshToken\",\"relationName\":\"RefreshTokenToUser\"},{\"name\":\"parentTasks\",\"kind\":\"object\",\"type\":\"Task\",\"relationName\":\"ParentTasks\"},{\"name\":\"childTasks\",\"kind\":\"object\",\"type\":\"Task\",\"relationName\":\"ChildTasks\"}],\"dbName\":\"user\"},\"RefreshToken\":{\"fields\":[{\"name\":\"id\",\"kind\":\"scalar\",\"type\":\"String\"},{\"name\":\"userId\",\"kind\":\"scalar\",\"type\":\"String\",\"dbName\":\"user_id\"},{\"name\":\"tokenHash\",\"kind\":\"scalar\",\"type\":\"String\",\"dbName\":\"token_hash\"},{\"name\":\"expiresAt\",\"kind\":\"scalar\",\"type\":\"DateTime\",\"dbName\":\"expires_at\"},{\"name\":\"revokedAt\",\"kind\":\"scalar\",\"type\":\"DateTime\",\"dbName\":\"revoked_at\"},{\"name\":\"createdAt\",\"kind\":\"scalar\",\"type\":\"DateTime\",\"dbName\":\"created_at\"},{\"name\":\"user\",\"kind\":\"object\",\"type\":\"User\",\"relationName\":\"RefreshTokenToUser\"}],\"dbName\":\"refresh_token\"},\"TaskTemplate\":{\"fields\":[{\"name\":\"id\",\"kind\":\"scalar\",\"type\":\"String\"},{\"name\":\"name\",\"kind\":\"scalar\",\"type\":\"String\"},{\"name\":\"iconUrl\",\"kind\":\"scalar\",\"type\":\"String\",\"dbName\":\"icon_url\"},{\"name\":\"category\",\"kind\":\"scalar\",\"type\":\"String\"},{\"name\":\"createdAt\",\"kind\":\"scalar\",\"type\":\"DateTime\",\"dbName\":\"created_at\"},{\"name\":\"Task\",\"kind\":\"object\",\"type\":\"Task\",\"relationName\":\"TaskToTaskTemplate\"}],\"dbName\":\"task_template\"},\"Task\":{\"fields\":[{\"name\":\"id\",\"kind\":\"scalar\",\"type\":\"String\"},{\"name\":\"parentId\",\"kind\":\"scalar\",\"type\":\"String\",\"dbName\":\"parent_id\"},{\"name\":\"childId\",\"kind\":\"scalar\",\"type\":\"String\",\"dbName\":\"child_id\"},{\"name\":\"templateId\",\"kind\":\"scalar\",\"type\":\"String\",\"dbName\":\"template_id\"},{\"name\":\"status\",\"kind\":\"enum\",\"type\":\"TaskStatus\"},{\"name\":\"completedAt\",\"kind\":\"scalar\",\"type\":\"DateTime\"},{\"name\":\"createdAt\",\"kind\":\"scalar\",\"type\":\"DateTime\"},{\"name\":\"parent\",\"kind\":\"object\",\"type\":\"User\",\"relationName\":\"ParentTasks\"},{\"name\":\"child\",\"kind\":\"object\",\"type\":\"User\",\"relationName\":\"ChildTasks\"},{\"name\":\"template\",\"kind\":\"object\",\"type\":\"TaskTemplate\",\"relationName\":\"TaskToTaskTemplate\"}],\"dbName\":\"task\"}},\"enums\":{},\"types\":{}}")
 defineDmmfProperty(exports.Prisma, config.runtimeDataModel)
 config.engineWasm = {
   getRuntime: async () => require('./query_engine_bg.js'),

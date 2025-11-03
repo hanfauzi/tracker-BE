@@ -24,6 +24,21 @@
             "date": 1761446213016,
             "name": "logs\\2025-10-26-app.log",
             "hash": "ee0c080d6e764b15b75529fd7f43ea2c0fe3757bcc036f50b0ba4967904131fe"
+        },
+        {
+            "date": 1761728096603,
+            "name": "logs\\2025-10-29-app.log",
+            "hash": "88aebed900f9ce4133f88783ef5458a0812be3c3275f6e696c370edb086bc07b"
+        },
+        {
+            "date": 1761879314514,
+            "name": "logs\\2025-10-31-app.log",
+            "hash": "1179287268beb22b8621a4af2f4931b56c2c80ccea60beccda2685e20cd23fcd"
+        },
+        {
+            "date": 1762140103222,
+            "name": "logs\\2025-11-03-app.log",
+            "hash": "238a66ba47f811d3077754b5afc44e4442ad44bdf1b5fe7ff0427717f861d4cb"
         }
     ],
     "hashType": "sha256"
